@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PrivacyLens / Orbit</title><link rel="stylesheet" href="style.css">
+</head><body>
+<header><div class="wrap bar">
+<div class="logo"><svg width="35" height="38" viewBox="0 0 36 38" fill="none"><path d="M18 2 33 8v10Q32 29 18 36 4 29 3 18V8Z" stroke="currentColor" stroke-width="2.8"/><circle cx="18" cy="17" r="7" stroke="currentColor" stroke-width="2.5"/><path d="m23 22 5 5" stroke="currentColor" stroke-width="3"/><circle cx="18" cy="17" r="2" fill="currentColor"/></svg>PRIVACY<span>LENS</span></div>
+<div class="row"><button id="gpu" class="flat">CPU</button><button id="language" class="flat">EN</button><button id="theme" class="flat" data-i="sun"></button><button id="help" class="flat" data-i="help"></button></div>
+</div></header>
+<main class="wrap"><input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+<div id="error" role="alert" hidden></div>
+<section id="home">
+<div class="planet">
+<div class="tele"><small class="status"><i></i><span data-t="local"></span></small><button id="motion" class="flat" aria-label="Pause">Ⅱ</button><span>YOLO11N &nbsp; / &nbsp; V.02 &nbsp; <em>× × ×</em></span></div>
+<h1 aria-label="PrivacyLens"><svg aria-hidden="true" viewBox="0 0 65 7" shape-rendering="crispEdges"><path fill="currentColor" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM0 4h1v1h-1zM0 5h1v1h-1zM0 6h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM6 6h1v1h-1zM10 6h1v1h-1zM12 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM16 0h1v1h-1zM14 1h1v1h-1zM14 2h1v1h-1zM14 3h1v1h-1zM14 4h1v1h-1zM14 5h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM14 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM18 0h1v1h-1zM22 0h1v1h-1zM18 1h1v1h-1zM22 1h1v1h-1zM18 2h1v1h-1zM22 2h1v1h-1zM18 3h1v1h-1zM22 3h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM20 6h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM24 1h1v1h-1zM28 1h1v1h-1zM24 2h1v1h-1zM28 2h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM28 3h1v1h-1zM24 4h1v1h-1zM28 4h1v1h-1zM24 5h1v1h-1zM28 5h1v1h-1zM24 6h1v1h-1zM28 6h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM33 0h1v1h-1zM34 0h1v1h-1zM30 1h1v1h-1zM30 2h1v1h-1zM30 3h1v1h-1zM30 4h1v1h-1zM30 5h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM33 6h1v1h-1zM34 6h1v1h-1zM36 0h1v1h-1zM40 0h1v1h-1zM36 1h1v1h-1zM40 1h1v1h-1zM37 2h1v1h-1zM39 2h1v1h-1zM38 3h1v1h-1zM38 4h1v1h-1zM38 5h1v1h-1zM38 6h1v1h-1zM42 0h1v1h-1zM42 1h1v1h-1zM42 2h1v1h-1zM42 3h1v1h-1zM42 4h1v1h-1zM42 5h1v1h-1zM42 6h1v1h-1zM43 6h1v1h-1zM44 6h1v1h-1zM45 6h1v1h-1zM46 6h1v1h-1zM48 0h1v1h-1zM49 0h1v1h-1zM50 0h1v1h-1zM51 0h1v1h-1zM52 0h1v1h-1zM48 1h1v1h-1zM48 2h1v1h-1zM48 3h1v1h-1zM49 3h1v1h-1zM50 3h1v1h-1zM51 3h1v1h-1zM48 4h1v1h-1zM48 5h1v1h-1zM48 6h1v1h-1zM49 6h1v1h-1zM50 6h1v1h-1zM51 6h1v1h-1zM52 6h1v1h-1zM54 0h1v1h-1zM58 0h1v1h-1zM54 1h1v1h-1zM55 1h1v1h-1zM58 1h1v1h-1zM54 2h1v1h-1zM55 2h1v1h-1zM58 2h1v1h-1zM54 3h1v1h-1zM56 3h1v1h-1zM58 3h1v1h-1zM54 4h1v1h-1zM57 4h1v1h-1zM58 4h1v1h-1zM54 5h1v1h-1zM57 5h1v1h-1zM58 5h1v1h-1zM54 6h1v1h-1zM58 6h1v1h-1zM61 0h1v1h-1zM62 0h1v1h-1zM63 0h1v1h-1zM64 0h1v1h-1zM60 1h1v1h-1zM60 2h1v1h-1zM61 3h1v1h-1zM62 3h1v1h-1zM63 3h1v1h-1zM64 4h1v1h-1zM64 5h1v1h-1zM60 6h1v1h-1zM61 6h1v1h-1zM62 6h1v1h-1zM63 6h1v1h-1z"/></svg></h1>
+<p data-t="title"></p>
+<div class="orbit"><div class="stars" aria-hidden="true"></div>
+<div class="meteor" aria-hidden="true"></div>
+<div class="fly" aria-hidden="true"><svg viewBox="0 0 39 22" shape-rendering="crispEdges">
+<path fill="#131830" d="M0 5H39V16H0Z"/><path fill="#518cc1" d="M1 6H14V15H1ZM25 6H38V15H25Z"/>
+<path fill="#94def1" d="M1 6H14V8H1ZM25 6H38V8H25Z"/>
+<path fill="#20375a" d="M5 6H6V15H5ZM9 6H10V15H9ZM29 6H30V15H29ZM33 6H34V15H33ZM1 10H14V11H1ZM25 10H38V11H25Z"/>
+<path fill="#9ba0a2" d="M15 4H24V16H15ZM18 15H21V20H18Z"/><path fill="#fff5ce" d="M15 4H22V13H15ZM16 16H23V18H16ZM14 18H25V20H14ZM19 1H20V5H19Z"/>
+<path fill="#383f47" d="M17 7H22V11H17Z"/><path class="led" fill="#adff78" d="M18 8H21V10H18ZM18 0H21V2H18Z"/></svg></div><canvas width="142" height="142" id="earth"></canvas><span class="cross">✦</span><span class="cross">+</span><span class="cross">✦</span><span class="cross">+</span></div>
+<div class="coordinates"><span>+ &nbsp; PL–02</span><span>EXIF &nbsp; / &nbsp; OCR &nbsp; +</span></div></div>
+<div id="drop"><div class="droptext"><h2 data-t="drop"></h2><p data-t="formats"></p></div>
+<button id="choose" class="primary" data-i="upload" data-t="choose"></button></div>
+<div class="features">
+<div><b data-i="scan" data-t="f1"></b><p data-t="p1"></p></div>
+<div><b data-i="text" data-t="f2"></b><p data-t="p2"></p></div>
+<div><b data-i="pin" data-t="f3"></b><p data-t="p3"></p></div>
+</div></section>
+<section id="busy" hidden><div class="reader" aria-hidden="true"><svg viewBox="0 0 44 36" shape-rendering="crispEdges"><path fill="currentColor" d="M0 0H10V2H2V10H0ZM34 0H44V10H42V2H34ZM0 26H2V34H10V36H0ZM34 34H42V26H44V36H34Z"/><path fill="#4879a2" d="M6 6H38V30H6Z"/><path fill="#fff4d5" d="M27 9H33V15H27Z"/><path fill="#99df74" d="M6 24H9V21H12V18H15V15H18V18H21V21H24V24H27V21H30V18H33V21H36V24H38V30H6Z"/></svg></div><h2 data-t="working"></h2><p id="step"></p></section>
+<section id="editor" hidden>
+<div class="bar titlebar"><div style="min-width:0"><h2 id="name"></h2><p id="size"></p></div><div class="row"><button id="replace" data-i="upload" data-t="replace"></button><button id="save" class="primary" data-i="down" data-t="save"></button><button id="close" data-i="x"></button></div></div>
+<div class="workspace"><div>
+<div class="panel"><div class="tools bar"><div class="row modes"><button id="original" data-t="original"></button><button id="after" data-t="after"></button><button id="compare" data-t="compare"></button></div><button id="manual" data-i="plus" data-t="manual"></button></div>
+<div id="stage"><div id="frame"><canvas id="view"></canvas><div id="marks"></div><div id="divider" hidden>↔</div></div></div>
+<div class="bar lower"><label><input id="outline" type="checkbox" checked><span data-t="outline"></span></label><input id="split" type="range" min="0" max="100" value="50" hidden><span id="hint"></span></div></div>
+<section class="panel report"><h3 data-i="report" data-t="report"></h3><div id="stats"></div><div id="warnings"></div>
+<details id="exif"><summary data-t="exif"></summary><div id="details"></div></details></section></div>
+<aside class="panel"><div class="bar"><h3 data-t="areas"></h3><button class="flat" id="all"></button></div><div id="list"></div>
+<details id="ocr"><summary data-t="read"></summary><div id="lines"></div></details>
+<p class="notice" data-i="lock" data-t="clean"></p></aside>
+</div></section>
+<footer class="bar"><span data-i="lock" data-t="offline"></span><span>PrivacyLens v2 · YOLO11n</span></footer>
+</main>
+<dialog id="modal"><button id="dismiss" data-i="x"></button><h2 data-t="how"></h2><p data-t="instructions"></p><p data-t="limits"></p><p data-t="gpuHelp"></p></dialog>
+<!--bundle--><script src="assets/ort.all.min.js"></script><script src="assets/full.umd.js"></script><script src="assets/jsQR.js"></script><script src="assets/tesseract.min.js"></script><script src="engine.js"></script><script src="app.js"></script>
+</body></html>
