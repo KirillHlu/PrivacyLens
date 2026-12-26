@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+predictions/
+runs/
+uploads/
+*.log
+*.zip
+QA.html
+PrivacyLens-Orbit.html
+.DS_Store
+Thumbs.db
